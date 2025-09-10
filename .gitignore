@@ -1,0 +1,36 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários
+*.log
+*.bak
+*.swp
+
+# Notebooks e checkpoints
+.ipynb_checkpoints/
+
+# Configurações locais e IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Dados sensíveis ou variáveis de ambiente
+.env
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build e distribuição
+build/
+dist/
+*.egg-info/
